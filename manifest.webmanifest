@@ -1,0 +1,9 @@
+{
+  "name": "JARVIS AI",
+  "short_name": "JARVIS",
+  "description": "A browser-based personal AI assistant with local tasks and voice commands.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#06101f",
+  "theme_color": "#071426"
+}
